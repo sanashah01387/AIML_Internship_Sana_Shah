@@ -1,6 +1,6 @@
 # AI & Machine Learning Internship: Week 1
 
-**Student:** Sana Shah
+**Student:** Syeda Sana Shah
 **Dataset:** Student Performance Dataset (student-mat.csv, 395 students, 33 original columns)
 **Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, Plotly, SciPy, Scikit-learn
 
