@@ -3,7 +3,7 @@
 **Student:** Sana Shah
 **Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, Plotly, SciPy, Scikit-learn, Joblib, Streamlit, pytest
 
-**Live app:** PASTE_LINK_HERE
+**Live app:** https://mbayqtpgxsuupprq4j2xxz.streamlit.app/
 
 ## Completed tasks
 
